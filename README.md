@@ -1,8 +1,14 @@
 # Calculadora de Rescisão CLT
 
+[![CI](https://github.com/AstralunaProject/calculadora-rescisao-clt/actions/workflows/ci.yml/badge.svg)](https://github.com/AstralunaProject/calculadora-rescisao-clt/actions/workflows/ci.yml) [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
+
 > Estime suas verbas rescisórias em qualquer modalidade de desligamento. Rápido, mobile-first, em pt-BR e sem enviar nenhum dado a servidor.
 
 [**Abrir a calculadora →**](https://astralunaproject.github.io/calculadora-rescisao-clt/)
+
+![Resultado de uma demissão sem justa causa com salário de R$ 3.500: saldo de salário, aviso prévio de 42 dias, 13º, férias com 1/3, descontos de INSS e o valor líquido a receber](docs/resultado.png)
+
+<sub>Exemplo: demissão sem justa causa, salário de R$ 3.500, de 14/03/2022 a 27/11/2026, uma férias vencida. [Abrir este cálculo](https://astralunaproject.github.io/calculadora-rescisao-clt/#m=sem_justa_causa&s=3500&a=2022-03-14&d=2026-11-27&av=indenizado&f=11200&fv=1&p=on).</sub>
 
 ---
 
